@@ -12,6 +12,7 @@ export default function App() {
         <Navbar />
         <main className="main-content">
           <Routes>
+            <Route path="/" element={<Dashboard />} />
             <Route path="/expenses" element={<Expenses />} />
             <Route path="/chat" element={<Chat />} />
             <Route path="/documents" element={<Documents />} />
