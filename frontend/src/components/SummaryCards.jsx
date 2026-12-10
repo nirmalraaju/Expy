@@ -6,17 +6,28 @@ export default function SummaryCards({ summary }) {
   return (
     <div className="stats-grid">
       <div className="card stat-card">
-        <span className="stat-label">Total Spent</span>
-        <strong className="stat-value">{total.toFixed(2)}</strong>
+        <div className="stat-top">
+          <span className="stat-label">Total spent</span>
+          <span className="stat-icon stat-icon-primary" aria-hidden="true">Σ</span>
+        </div>
+        <strong className="stat-value">{total.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</strong>
+        <span className="stat-sub">In the selected period</span>
       </div>
 
       <div className="card stat-card">
-        <span className="stat-label">Expenses</span>
+        <div className="stat-top">
+          <span className="stat-label">Transactions</span>
+          <span className="stat-icon stat-icon-blue" aria-hidden="true">#</span>
+        </div>
         <strong className="stat-value">{count}</strong>
+        <span className="stat-sub">Recorded expenses</span>
       </div>
 
       <div className="card stat-card">
-        <span className="stat-label">Top Category</span>
+        <div className="stat-top">
+          <span className="stat-label">Top category</span>
+          <span className="stat-icon stat-icon-green" aria-hidden="true">↗</span>
+        </div>
         <strong className="stat-value">
           {topCategory ? topCategory.category : "—"}
         </strong>

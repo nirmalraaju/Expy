@@ -38,7 +38,10 @@ export default function Dashboard() {
   return (
     <div className="page">
       <div className="page-header">
-        <h1>Dashboard</h1>
+        <div>
+          <p className="eyebrow">Financial overview</p>
+          <h1>Dashboard</h1>
+        </div>
         <div className="quick-filters">
           <button
             type="button"
